@@ -76,7 +76,7 @@ function compileToneBlock(data: BlockData): string {
 
 function compileOutputFormatBlock(data: BlockData): string {
   const formatData = data as { format: string; jsonSchema?: string };
-  let content = '';
+  let content: string;
 
   switch (formatData.format) {
     case 'plain':

@@ -195,7 +195,7 @@ export const BuilderPage: React.FC = () => {
       onDragEnd={handleDragEnd}
     >
       <div className="h-screen flex flex-col bg-slate-50">
-        <header className="bg-white border-b border-slate-200 px-4 py-3 flex items-center justify-between flex-shrink-0">
+        <header className="bg-white border-b border-slate-200 px-4 py-3 flex items-center justify-between shrink-0">
           <div className="flex items-center gap-4">
             <button
               onClick={() => navigate('/programs')}
@@ -245,7 +245,7 @@ export const BuilderPage: React.FC = () => {
             onDeleteBlock={handleBlockDelete}
           />
           
-          <BlockLibrary className="w-72 flex-shrink-0" />
+          <BlockLibrary className="w-72 shrink-0" />
         </div>
 
         <CompiledPanel compiledText={compiledText} />

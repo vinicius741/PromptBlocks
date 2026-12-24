@@ -23,7 +23,7 @@ function DraggableBlock({ type }: DraggableBlockProps) {
       style={style}
       {...listeners}
       {...attributes}
-      className={`cursor-grab rounded-lg border border-gray-200 bg-white p-3 shadow-sm transition hover:shadow-md active:cursor-grabbing`}
+      className={`cursor-grab rounded-lg border border-gray-200 bg-white p-3 shadow-xs transition hover:shadow-md active:cursor-grabbing`}
     >
       <div className="flex items-center gap-2">
         <div className={`h-3 w-3 rounded-full bg-${blockMeta.color}`} />

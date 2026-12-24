@@ -19,7 +19,7 @@ export function ProgramCard({
 
   return (
     <article
-      className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:shadow-md"
+      className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs transition hover:-translate-y-0.5 hover:shadow-md"
       onClick={onOpen}
       onKeyDown={(event) => {
         if (event.key === 'Enter') {

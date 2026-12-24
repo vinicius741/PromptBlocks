@@ -23,7 +23,7 @@ export function Canvas({ blocks, selectedBlockId, onSelect, onRemove, onDuplicat
       ].join(' ')}
     >
       {blocks.length === 0 ? (
-        <div className="h-full flex flex-col items-center justify-center text-gray-400 min-h-[12rem]">
+        <div className="h-full flex flex-col items-center justify-center text-gray-400 min-h-48">
           <p className="text-sm mb-2">Canvas is empty</p>
           <p className="text-xs">Drag blocks from the library or click Add</p>
         </div>

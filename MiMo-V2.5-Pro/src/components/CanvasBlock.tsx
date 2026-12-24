@@ -93,7 +93,7 @@ export function CanvasBlock({
     <div
       ref={setNodeRef}
       style={style}
-      className={`group relative cursor-pointer rounded-lg border bg-white p-3 shadow-sm transition-all hover:shadow-md ${
+      className={`group relative cursor-pointer rounded-lg border bg-white p-3 shadow-xs transition-all hover:shadow-md ${
         isSelected ? 'border-blue-500 ring-2 ring-blue-200' : 'border-slate-200'
       } ${isDragging ? 'opacity-50' : ''}`}
       onClick={(e) => {
@@ -105,7 +105,7 @@ export function CanvasBlock({
         <div
           {...attributes}
           {...listeners}
-          className="mt-0.5 flex h-6 w-6 shrink-0 cursor-grab items-center justify-center rounded text-slate-400 hover:bg-slate-100 active:cursor-grabbing"
+          className="mt-0.5 flex h-6 w-6 shrink-0 cursor-grab items-center justify-center rounded-sm text-slate-400 hover:bg-slate-100 active:cursor-grabbing"
         >
           <svg className="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path
@@ -134,7 +134,7 @@ export function CanvasBlock({
             e.stopPropagation()
             onDuplicate()
           }}
-          className="flex h-6 w-6 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 shadow-sm hover:bg-blue-50 hover:text-blue-600"
+          className="flex h-6 w-6 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 shadow-xs hover:bg-blue-50 hover:text-blue-600"
           title="Duplicate"
         >
           <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -151,7 +151,7 @@ export function CanvasBlock({
             e.stopPropagation()
             onRemove()
           }}
-          className="flex h-6 w-6 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 shadow-sm hover:bg-red-50 hover:text-red-600"
+          className="flex h-6 w-6 items-center justify-center rounded-full border border-slate-200 bg-white text-slate-500 shadow-xs hover:bg-red-50 hover:text-red-600"
           title="Remove"
         >
           <svg className="h-3 w-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
