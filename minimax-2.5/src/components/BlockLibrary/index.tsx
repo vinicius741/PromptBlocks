@@ -34,7 +34,7 @@ const DraggableBlockType: React.FC<DraggableBlockTypeProps> = ({ definition }) =
       {...listeners}
       {...attributes}
       className={`flex items-center gap-3 p-3 rounded-lg border border-slate-200 bg-white cursor-grab transition-all ${
-        isDragging ? 'opacity-50 shadow-lg' : 'hover:border-slate-300 hover:shadow-sm'
+        isDragging ? 'opacity-50 shadow-lg' : 'hover:border-slate-300 hover:shadow-xs'
       }`}
       style={{ borderLeftColor: definition.color, borderLeftWidth: '3px' }}
     >

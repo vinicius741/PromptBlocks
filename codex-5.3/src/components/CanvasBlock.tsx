@@ -41,7 +41,7 @@ export function CanvasBlock({
 
   return (
     <li
-      className={`rounded-xl border p-4 shadow-sm transition ${
+      className={`rounded-xl border p-4 shadow-xs transition ${
         isSelected
           ? 'border-sky-500 bg-sky-50/70 shadow-sky-100'
           : 'border-slate-200 bg-white hover:border-sky-200'

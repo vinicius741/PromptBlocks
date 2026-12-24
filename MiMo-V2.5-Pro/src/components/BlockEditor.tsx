@@ -59,7 +59,7 @@ function RoleEditor({
         value={data.role}
         onChange={(e) => onChange({ ...block, data: { ...data, role: e.target.value } })}
         placeholder="e.g., Senior Python Developer"
-        className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+        className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
         rows={3}
       />
     </div>
@@ -81,7 +81,7 @@ function TaskEditor({
         value={data.task}
         onChange={(e) => onChange({ ...block, data: { ...data, task: e.target.value } })}
         placeholder="e.g., Write unit tests for the given function"
-        className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+        className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
         rows={3}
       />
     </div>
@@ -103,7 +103,7 @@ function ContextEditor({
         value={data.context}
         onChange={(e) => onChange({ ...block, data: { ...data, context: e.target.value } })}
         placeholder="e.g., We're building a React app with TypeScript"
-        className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+        className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
         rows={3}
       />
     </div>
@@ -126,7 +126,7 @@ function ToneEditor({
         value={data.tone}
         onChange={(e) => onChange({ ...block, data: { ...data, tone: e.target.value } })}
         placeholder="e.g., Professional, concise, friendly"
-        className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+        className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
       />
     </div>
   )
@@ -167,11 +167,11 @@ function ConstraintsEditor({
               value={item}
               onChange={(e) => updateItem(i, e.target.value)}
               placeholder={`Constraint ${i + 1}`}
-              className="flex-1 rounded-lg border border-slate-200 px-3 py-1.5 text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+              className="flex-1 rounded-lg border border-slate-200 px-3 py-1.5 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
             />
             <button
               onClick={() => removeItem(i)}
-              className="rounded px-2 text-slate-400 hover:bg-red-50 hover:text-red-500"
+              className="rounded-sm px-2 text-slate-400 hover:bg-red-50 hover:text-red-500"
             >
               ×
             </button>
@@ -209,7 +209,7 @@ function OutputFormatEditor({
               data: { ...data, format: e.target.value as OutputFormatData['format'] },
             })
           }
-          className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+          className="w-full rounded-lg border border-slate-200 px-3 py-2 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
         >
           <option value="plain_text">Plain text</option>
           <option value="bullet_list">Bullet list</option>
@@ -223,7 +223,7 @@ function OutputFormatEditor({
             value={data.jsonSchema}
             onChange={(e) => onChange({ ...block, data: { ...data, jsonSchema: e.target.value } })}
             placeholder='{"type":"object","properties":{...}}'
-            className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+            className="w-full rounded-lg border border-slate-200 px-3 py-2 font-mono text-xs focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
             rows={4}
           />
         </div>
@@ -283,14 +283,14 @@ function ExamplesEditor({
                 value={ex.input}
                 onChange={(e) => updateExample(i, 'input', e.target.value)}
                 placeholder="Input"
-                className="w-full rounded border border-slate-200 px-2 py-1.5 text-sm focus:border-blue-500 focus:outline-none"
+                className="w-full rounded-sm border border-slate-200 px-2 py-1.5 text-sm focus:border-blue-500 focus:outline-hidden"
               />
               <input
                 type="text"
                 value={ex.output}
                 onChange={(e) => updateExample(i, 'output', e.target.value)}
                 placeholder="Output"
-                className="w-full rounded border border-slate-200 px-2 py-1.5 text-sm focus:border-blue-500 focus:outline-none"
+                className="w-full rounded-sm border border-slate-200 px-2 py-1.5 text-sm focus:border-blue-500 focus:outline-hidden"
               />
             </div>
           </div>

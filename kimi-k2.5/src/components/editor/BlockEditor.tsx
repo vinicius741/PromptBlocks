@@ -109,7 +109,7 @@ function RoleEditor({
           value={data.role}
           onChange={(e) => onChange({ ...data, role: e.target.value })}
           placeholder="e.g., Expert Python Developer"
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-blue-500"
         />
         <p className="text-xs text-gray-500 mt-1">
           This will compile to: &quot;You are a [role]&quot;
@@ -137,7 +137,7 @@ function TaskEditor({
           onChange={(e) => onChange({ ...data, task: e.target.value })}
           placeholder="e.g., Write a function to calculate fibonacci numbers"
           rows={4}
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-blue-500"
         />
         <p className="text-xs text-gray-500 mt-1">
           This will compile to: &quot;Your task: [task]&quot;
@@ -165,7 +165,7 @@ function ContextEditor({
           onChange={(e) => onChange({ ...data, context: e.target.value })}
           placeholder="Provide background information, constraints, or relevant details..."
           rows={6}
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-blue-500"
         />
       </div>
     </div>
@@ -205,7 +205,7 @@ function ConstraintsEditor({
               value={constraint}
               onChange={(e) => updateConstraint(index, e.target.value)}
               placeholder={`Constraint ${index + 1}`}
-              className="flex-1 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="flex-1 px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-blue-500"
             />
             <button
               onClick={() => removeConstraint(index)}
@@ -258,7 +258,7 @@ function ToneEditor({
           value={data.tone}
           onChange={(e) => onChange({ ...data, tone: e.target.value })}
           placeholder="e.g., Professional and concise"
-          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+          className="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-blue-500"
         />
       </div>
 
@@ -331,7 +331,7 @@ function OutputFormatEditor({
             onChange={(e) => onChange({ ...data, jsonSchema: e.target.value })}
             placeholder={`{\n  "type": "object",\n  "properties": {\n    "result": { "type": "string" }\n  }\n}`}
             rows={8}
-            className="w-full px-3 py-2 font-mono text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-full px-3 py-2 font-mono text-sm border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-blue-500"
           />
         </div>
       )}
@@ -386,7 +386,7 @@ function ExamplesEditor({
                 onChange={(e) => updateExample(index, 'input', e.target.value)}
                 placeholder="Example input..."
                 rows={2}
-                className="w-full px-3 py-2 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full px-3 py-2 text-sm border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-blue-500"
               />
             </div>
             <div>
@@ -396,7 +396,7 @@ function ExamplesEditor({
                 onChange={(e) => updateExample(index, 'output', e.target.value)}
                 placeholder="Expected output..."
                 rows={3}
-                className="w-full px-3 py-2 text-sm border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full px-3 py-2 text-sm border border-gray-300 rounded-md focus:outline-hidden focus:ring-2 focus:ring-blue-500"
               />
             </div>
           </div>

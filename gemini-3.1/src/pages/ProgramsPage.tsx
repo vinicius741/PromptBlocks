@@ -61,7 +61,7 @@ export default function ProgramsPage() {
       </div>
 
       {programs.length === 0 ? (
-        <div className="text-center py-16 bg-white rounded-xl shadow-sm border border-gray-100">
+        <div className="text-center py-16 bg-white rounded-xl shadow-xs border border-gray-100">
           <h2 className="text-xl font-medium text-gray-600 mb-2">
             No programs yet
           </h2>
@@ -106,21 +106,21 @@ export default function ProgramsPage() {
                       setPrograms(getPrograms());
                     }
                   }}
-                  className="p-2 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded"
+                  className="p-2 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-sm"
                   title="Rename"
                 >
                   <Edit size={16} />
                 </button>
                 <button
                   onClick={(e) => handleDuplicate(e, program)}
-                  className="p-2 text-gray-500 hover:text-green-600 hover:bg-green-50 rounded"
+                  className="p-2 text-gray-500 hover:text-green-600 hover:bg-green-50 rounded-sm"
                   title="Duplicate"
                 >
                   <Copy size={16} />
                 </button>
                 <button
                   onClick={(e) => handleDelete(e, program.id)}
-                  className="p-2 text-gray-500 hover:text-red-600 hover:bg-red-50 rounded"
+                  className="p-2 text-gray-500 hover:text-red-600 hover:bg-red-50 rounded-sm"
                   title="Delete"
                 >
                   <Trash2 size={16} />

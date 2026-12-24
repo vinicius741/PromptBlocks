@@ -76,7 +76,7 @@ export const CanvasBlock: React.FC<CanvasBlockProps> = ({
       </div>
 
       <div
-        className="w-10 h-10 rounded-lg flex items-center justify-center flex-shrink-0"
+        className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0"
         style={{ backgroundColor: `${definition.color}15` }}
       >
         <Icon size={20} style={{ color: definition.color }} />
@@ -85,7 +85,7 @@ export const CanvasBlock: React.FC<CanvasBlockProps> = ({
       <div className="flex-1 min-w-0">
         <div className="flex items-center gap-2 mb-1">
           <span
-            className="text-xs font-semibold px-2 py-0.5 rounded"
+            className="text-xs font-semibold px-2 py-0.5 rounded-sm"
             style={{ backgroundColor: `${definition.color}15`, color: definition.color }}
           >
             {definition.label}
@@ -100,7 +100,7 @@ export const CanvasBlock: React.FC<CanvasBlockProps> = ({
             e.stopPropagation();
             onDuplicate();
           }}
-          className="p-1.5 rounded hover:bg-slate-100 text-slate-400 hover:text-slate-600"
+          className="p-1.5 rounded-sm hover:bg-slate-100 text-slate-400 hover:text-slate-600"
           title="Duplicate"
         >
           <Copy size={16} />
@@ -110,7 +110,7 @@ export const CanvasBlock: React.FC<CanvasBlockProps> = ({
             e.stopPropagation();
             onDelete();
           }}
-          className="p-1.5 rounded hover:bg-red-50 text-slate-400 hover:text-red-500"
+          className="p-1.5 rounded-sm hover:bg-red-50 text-slate-400 hover:text-red-500"
           title="Delete"
         >
           <Trash2 size={16} />

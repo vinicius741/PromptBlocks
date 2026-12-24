@@ -49,7 +49,7 @@ export const CompiledPanel: React.FC<CompiledPanelProps> = ({ compiledText }) =>
         readOnly
         value={compiledText}
         placeholder="Your compiled prompt will appear here..."
-        className="w-full h-40 px-4 py-3 border border-slate-200 rounded-lg bg-slate-50 text-sm font-mono text-slate-700 resize-none focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent"
+        className="w-full h-40 px-4 py-3 border border-slate-200 rounded-lg bg-slate-50 text-sm font-mono text-slate-700 resize-none focus:outline-hidden focus:ring-2 focus:ring-primary focus:border-transparent"
       />
     </div>
   );

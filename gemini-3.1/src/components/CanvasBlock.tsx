@@ -33,7 +33,7 @@ export default function CanvasBlock({
     <div
       ref={setNodeRef}
       style={style}
-      className={`relative group bg-white border rounded-xl overflow-hidden shadow-sm transition-all ${
+      className={`relative group bg-white border rounded-xl overflow-hidden shadow-xs transition-all ${
         isSelected
           ? "border-blue-500 ring-2 ring-blue-100"
           : "border-gray-200 hover:border-blue-300"
@@ -72,13 +72,13 @@ export default function CanvasBlock({
         </div>
 
         {/* Actions */}
-        <div className="flex items-center gap-1 p-2 opacity-0 group-hover:opacity-100 transition-opacity bg-gradient-to-l from-white via-white to-transparent pl-6 pr-3 h-full shrink-0">
+        <div className="flex items-center gap-1 p-2 opacity-0 group-hover:opacity-100 transition-opacity bg-linear-to-l from-white via-white to-transparent pl-6 pr-3 h-full shrink-0">
           <button
             onClick={(e) => {
               e.stopPropagation();
               onSelect();
             }}
-            className="p-1.5 text-blue-600 hover:bg-blue-50 rounded"
+            className="p-1.5 text-blue-600 hover:bg-blue-50 rounded-sm"
             title="Edit"
           >
             <Edit2 size={14} />
@@ -88,7 +88,7 @@ export default function CanvasBlock({
               e.stopPropagation();
               onDuplicate();
             }}
-            className="p-1.5 text-green-600 hover:bg-green-50 rounded"
+            className="p-1.5 text-green-600 hover:bg-green-50 rounded-sm"
             title="Duplicate"
           >
             <Copy size={14} />
@@ -98,7 +98,7 @@ export default function CanvasBlock({
               e.stopPropagation();
               onDelete();
             }}
-            className="p-1.5 text-red-600 hover:bg-red-50 rounded"
+            className="p-1.5 text-red-600 hover:bg-red-50 rounded-sm"
             title="Delete"
           >
             <Trash2 size={14} />

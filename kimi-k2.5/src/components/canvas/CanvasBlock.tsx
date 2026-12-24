@@ -127,7 +127,7 @@ export function CanvasBlock({
       {/* Content */}
       <div className="pl-8 pr-20">
         <div className="flex items-center gap-2 mb-1">
-          <div className={`w-6 h-6 rounded ${config.color} flex items-center justify-center`}>
+          <div className={`w-6 h-6 rounded-sm ${config.color} flex items-center justify-center`}>
             {Icon && <Icon className="w-3.5 h-3.5 text-white" />}
           </div>
           <span className="text-sm font-medium text-gray-900">{config.label}</span>
@@ -148,7 +148,7 @@ export function CanvasBlock({
             e.stopPropagation();
             onDuplicate();
           }}
-          className="p-1.5 text-gray-400 hover:text-blue-600 hover:bg-blue-50 rounded transition-colors"
+          className="p-1.5 text-gray-400 hover:text-blue-600 hover:bg-blue-50 rounded-sm transition-colors"
           title="Duplicate"
         >
           <Copy className="w-4 h-4" />
@@ -158,7 +158,7 @@ export function CanvasBlock({
             e.stopPropagation();
             onRemove();
           }}
-          className="p-1.5 text-gray-400 hover:text-red-600 hover:bg-red-50 rounded transition-colors"
+          className="p-1.5 text-gray-400 hover:text-red-600 hover:bg-red-50 rounded-sm transition-colors"
           title="Remove"
         >
           <Trash2 className="w-4 h-4" />

@@ -184,7 +184,7 @@ export function BuilderPage() {
             </span>
             <button
               onClick={handleSave}
-              className="rounded bg-blue-600 px-3 py-1 text-sm text-white transition hover:bg-blue-700"
+              className="rounded-sm bg-blue-600 px-3 py-1 text-sm text-white transition hover:bg-blue-700"
             >
               Save Now
             </button>

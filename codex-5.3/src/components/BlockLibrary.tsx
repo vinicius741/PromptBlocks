@@ -10,7 +10,7 @@ interface LibraryDragData {
 
 export function BlockLibrary() {
   return (
-    <aside className="h-full overflow-y-auto border-l border-slate-200 bg-white/90 p-4 backdrop-blur">
+    <aside className="h-full overflow-y-auto border-l border-slate-200 bg-white/90 p-4 backdrop-blur-sm">
       <div className="mb-4">
         <h2 className="text-lg font-bold text-slate-900">Block Library</h2>
         <p className="text-sm text-slate-600">
@@ -43,7 +43,7 @@ function LibraryItem({ definition }: { definition: BlockDefinition }) {
 
   return (
     <button
-      className={`w-full rounded-xl border p-3 text-left shadow-sm transition ${
+      className={`w-full rounded-xl border p-3 text-left shadow-xs transition ${
         isDragging
           ? 'border-sky-400 bg-sky-50 opacity-70'
           : 'border-slate-200 bg-slate-50 hover:border-sky-300 hover:bg-sky-50/60'

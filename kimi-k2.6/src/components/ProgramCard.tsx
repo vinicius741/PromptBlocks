@@ -17,7 +17,7 @@ export function ProgramCard({
 }: ProgramCardProps) {
   return (
     <div
-      className="bg-white rounded-lg border border-gray-200 p-4 shadow-sm hover:shadow-md transition-shadow cursor-pointer"
+      className="bg-white rounded-lg border border-gray-200 p-4 shadow-xs hover:shadow-md transition-shadow cursor-pointer"
       onClick={() => onOpen(program.id)}
     >
       <div className="flex items-start justify-between">
@@ -34,7 +34,7 @@ export function ProgramCard({
         </span>
         <div className="flex gap-2">
           <button
-            className="text-xs px-2 py-1 rounded border border-gray-200 hover:bg-gray-50 text-gray-700"
+            className="text-xs px-2 py-1 rounded-sm border border-gray-200 hover:bg-gray-50 text-gray-700"
             onClick={(e) => {
               e.stopPropagation()
               onRename(program.id)
@@ -43,7 +43,7 @@ export function ProgramCard({
             Rename
           </button>
           <button
-            className="text-xs px-2 py-1 rounded border border-gray-200 hover:bg-gray-50 text-gray-700"
+            className="text-xs px-2 py-1 rounded-sm border border-gray-200 hover:bg-gray-50 text-gray-700"
             onClick={(e) => {
               e.stopPropagation()
               onDuplicate(program.id)
@@ -52,7 +52,7 @@ export function ProgramCard({
             Duplicate
           </button>
           <button
-            className="text-xs px-2 py-1 rounded border border-red-200 hover:bg-red-50 text-red-600"
+            className="text-xs px-2 py-1 rounded-sm border border-red-200 hover:bg-red-50 text-red-600"
             onClick={(e) => {
               e.stopPropagation()
               onDelete(program.id)

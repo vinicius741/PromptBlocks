@@ -59,7 +59,7 @@ export function ProgramCard({
               onChange={(e) => setEditName(e.target.value)}
               onBlur={handleSave}
               onKeyDown={handleKeyDown}
-              className="w-full px-2 py-1 text-lg font-semibold border border-blue-500 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
+              className="w-full px-2 py-1 text-lg font-semibold border border-blue-500 rounded-sm focus:outline-hidden focus:ring-2 focus:ring-blue-500"
               autoFocus
               onClick={(e) => e.stopPropagation()}
             />
@@ -139,7 +139,7 @@ export function ProgramCard({
       </div>
 
       <div className="mt-3 flex items-center text-sm text-gray-600">
-        <span className="bg-blue-50 text-blue-700 px-2 py-0.5 rounded text-xs font-medium">
+        <span className="bg-blue-50 text-blue-700 px-2 py-0.5 rounded-sm text-xs font-medium">
           {program.blocks.length} block{program.blocks.length !== 1 ? 's' : ''}
         </span>
       </div>

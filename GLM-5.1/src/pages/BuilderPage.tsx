@@ -136,7 +136,7 @@ export default function BuilderPage() {
         <div className="flex items-center gap-3">
           <button
             onClick={() => navigate('/programs')}
-            className="rounded p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600"
+            className="rounded-sm p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600"
           >
             <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" />
@@ -150,7 +150,7 @@ export default function BuilderPage() {
           </span>
           <button
             onClick={saveNow}
-            className="rounded border border-gray-200 px-3 py-1 text-xs font-medium text-gray-600 hover:bg-gray-50"
+            className="rounded-sm border border-gray-200 px-3 py-1 text-xs font-medium text-gray-600 hover:bg-gray-50"
           >
             Save now
           </button>
