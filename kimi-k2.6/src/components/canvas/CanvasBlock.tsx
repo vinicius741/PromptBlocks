@@ -69,7 +69,7 @@ export function CanvasBlock({
       ref={setNodeRef}
       style={style}
       className={[
-        'relative flex items-start gap-3 p-3 mb-2 bg-white border rounded-md shadow-sm group',
+        'relative flex items-start gap-3 p-3 mb-2 bg-white border rounded-md shadow-xs group',
         isSelected
           ? 'border-blue-500 ring-1 ring-blue-500'
           : 'border-gray-200 hover:border-gray-300',
@@ -77,7 +77,7 @@ export function CanvasBlock({
       onClick={() => onSelect(block.id)}
     >
       <button
-        className="mt-1 p-1 rounded text-gray-400 hover:text-gray-600 cursor-grab active:cursor-grabbing"
+        className="mt-1 p-1 rounded-sm text-gray-400 hover:text-gray-600 cursor-grab active:cursor-grabbing"
         {...attributes}
         {...listeners}
         aria-label="Drag to reorder"
@@ -104,7 +104,7 @@ export function CanvasBlock({
 
       <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
         <button
-          className="text-xs px-2 py-1 rounded border border-gray-200 hover:bg-gray-50 text-gray-600"
+          className="text-xs px-2 py-1 rounded-sm border border-gray-200 hover:bg-gray-50 text-gray-600"
           onClick={(e) => {
             e.stopPropagation()
             onDuplicate(block.id)
@@ -113,7 +113,7 @@ export function CanvasBlock({
           Duplicate
         </button>
         <button
-          className="text-xs px-2 py-1 rounded border border-red-200 hover:bg-red-50 text-red-600"
+          className="text-xs px-2 py-1 rounded-sm border border-red-200 hover:bg-red-50 text-red-600"
           onClick={(e) => {
             e.stopPropagation()
             onRemove(block.id)

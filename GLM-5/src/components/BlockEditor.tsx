@@ -66,13 +66,13 @@ export function BlockEditor({ block, onSave, onClose }: BlockEditorProps) {
         <div className="mt-6 flex justify-end gap-2">
           <button
             onClick={onClose}
-            className="rounded border border-gray-300 px-4 py-2 text-gray-700 transition hover:bg-gray-50"
+            className="rounded-sm border border-gray-300 px-4 py-2 text-gray-700 transition hover:bg-gray-50"
           >
             Cancel
           </button>
           <button
             onClick={handleSave}
-            className="rounded bg-blue-600 px-4 py-2 text-white transition hover:bg-blue-700"
+            className="rounded-sm bg-blue-600 px-4 py-2 text-white transition hover:bg-blue-700"
           >
             Save
           </button>
@@ -93,7 +93,7 @@ function RoleEditor({ data, onChange }: { data: RoleData; onChange: (data: RoleD
         value={data.role}
         onChange={(e) => onChange({ role: e.target.value })}
         placeholder="e.g., You are an expert software architect..."
-        className="w-full rounded border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none"
+        className="w-full rounded-sm border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-hidden"
         rows={4}
       />
     </div>
@@ -111,7 +111,7 @@ function TaskEditor({ data, onChange }: { data: TaskData; onChange: (data: TaskD
         value={data.task}
         onChange={(e) => onChange({ task: e.target.value })}
         placeholder="e.g., Write a comprehensive code review..."
-        className="w-full rounded border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none"
+        className="w-full rounded-sm border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-hidden"
         rows={4}
       />
     </div>
@@ -135,7 +135,7 @@ function ContextEditor({
         value={data.context}
         onChange={(e) => onChange({ context: e.target.value })}
         placeholder="e.g., The application is a React-based dashboard..."
-        className="w-full rounded border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none"
+        className="w-full rounded-sm border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-hidden"
         rows={4}
       />
     </div>
@@ -175,11 +175,11 @@ function ConstraintsEditor({
               value={item}
               onChange={(e) => updateItem(index, e.target.value)}
               placeholder="Enter a constraint..."
-              className="flex-1 rounded border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none"
+              className="flex-1 rounded-sm border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-hidden"
             />
             <button
               onClick={() => removeItem(index)}
-              className="rounded bg-red-50 px-3 text-red-600 transition hover:bg-red-100"
+              className="rounded-sm bg-red-50 px-3 text-red-600 transition hover:bg-red-100"
             >
               ×
             </button>
@@ -188,7 +188,7 @@ function ConstraintsEditor({
       </div>
       <button
         onClick={addItem}
-        className="mt-2 rounded border border-dashed border-gray-300 px-4 py-2 text-sm text-gray-600 transition hover:border-gray-400"
+        className="mt-2 rounded-sm border border-dashed border-gray-300 px-4 py-2 text-sm text-gray-600 transition hover:border-gray-400"
       >
         + Add Constraint
       </button>
@@ -205,7 +205,7 @@ function ToneEditor({ data, onChange }: { data: ToneData; onChange: (data: ToneD
         value={data.tone}
         onChange={(e) => onChange({ tone: e.target.value })}
         placeholder="e.g., Professional, concise, and friendly..."
-        className="w-full rounded border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none"
+        className="w-full rounded-sm border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-hidden"
         rows={3}
       />
     </div>
@@ -227,7 +227,7 @@ function OutputFormatEditor({
         <select
           value={data.format}
           onChange={(e) => onChange({ ...data, format: e.target.value as OutputFormatData['format'] })}
-          className="w-full rounded border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none"
+          className="w-full rounded-sm border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-hidden"
         >
           <option value="plain">Plain Text</option>
           <option value="bullet">Bullet Points</option>
@@ -243,7 +243,7 @@ function OutputFormatEditor({
             value={data.jsonSchema || ''}
             onChange={(e) => onChange({ ...data, jsonSchema: e.target.value })}
             placeholder='{"type": "object", "properties": {...}}'
-            className="w-full rounded border border-gray-300 p-2 font-mono text-sm focus:border-blue-500 focus:outline-none"
+            className="w-full rounded-sm border border-gray-300 p-2 font-mono text-sm focus:border-blue-500 focus:outline-hidden"
             rows={4}
           />
         </div>
@@ -281,7 +281,7 @@ function ExamplesEditor({
       </label>
       <div className="space-y-4">
         {data.examples.map((example, index) => (
-          <div key={index} className="rounded border border-gray-200 p-3">
+          <div key={index} className="rounded-sm border border-gray-200 p-3">
             <div className="mb-2 flex items-center justify-between">
               <span className="text-xs font-medium text-gray-500">Example {index + 1}</span>
               <button
@@ -297,7 +297,7 @@ function ExamplesEditor({
                 <textarea
                   value={example.input}
                   onChange={(e) => updateExample(index, 'input', e.target.value)}
-                  className="w-full rounded border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none"
+                  className="w-full rounded-sm border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-hidden"
                   rows={2}
                 />
               </div>
@@ -306,7 +306,7 @@ function ExamplesEditor({
                 <textarea
                   value={example.output}
                   onChange={(e) => updateExample(index, 'output', e.target.value)}
-                  className="w-full rounded border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-none"
+                  className="w-full rounded-sm border border-gray-300 p-2 text-sm focus:border-blue-500 focus:outline-hidden"
                   rows={2}
                 />
               </div>
@@ -316,7 +316,7 @@ function ExamplesEditor({
       </div>
       <button
         onClick={addExample}
-        className="mt-2 rounded border border-dashed border-gray-300 px-4 py-2 text-sm text-gray-600 transition hover:border-gray-400"
+        className="mt-2 rounded-sm border border-dashed border-gray-300 px-4 py-2 text-sm text-gray-600 transition hover:border-gray-400"
       >
         + Add Example
       </button>

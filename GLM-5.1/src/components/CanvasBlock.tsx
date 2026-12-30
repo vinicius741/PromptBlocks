@@ -40,7 +40,7 @@ export default function CanvasBlock({
     <div
       ref={setNodeRef}
       style={style}
-      className={`flex items-center gap-3 rounded-lg border bg-white p-3 shadow-sm transition-all ${
+      className={`flex items-center gap-3 rounded-lg border bg-white p-3 shadow-xs transition-all ${
         isDragging ? 'z-10 opacity-60 shadow-lg' : ''
       } ${isSelected ? 'border-blue-400 ring-2 ring-blue-100' : 'border-gray-200'}`}
     >
@@ -63,7 +63,7 @@ export default function CanvasBlock({
       <div className="flex shrink-0 gap-1">
         <button
           onClick={() => onDuplicate(block.id)}
-          className="rounded p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600"
+          className="rounded-sm p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600"
           title="Duplicate"
         >
           <svg className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
@@ -72,7 +72,7 @@ export default function CanvasBlock({
         </button>
         <button
           onClick={() => onRemove(block.id)}
-          className="rounded p-1 text-gray-400 hover:bg-red-50 hover:text-red-500"
+          className="rounded-sm p-1 text-gray-400 hover:bg-red-50 hover:text-red-500"
           title="Remove"
         >
           <svg className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">

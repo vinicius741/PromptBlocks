@@ -24,7 +24,7 @@ export function ProgramCard({
   })
 
   return (
-    <div className="group rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:shadow-md">
+    <div className="group rounded-xl border border-slate-200 bg-white p-5 shadow-xs transition hover:shadow-md">
       <div className="mb-3 cursor-pointer" onClick={onOpen}>
         <h3 className="text-lg font-semibold text-slate-900">{program.name}</h3>
         <span className="mt-1 inline-block rounded-full bg-blue-100 px-2.5 py-0.5 text-xs font-medium text-blue-700">

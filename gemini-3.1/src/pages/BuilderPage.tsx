@@ -254,7 +254,7 @@ export default function BuilderPage() {
                 </button>
               </div>
               <textarea
-                className="flex-1 w-full p-4 resize-none focus:outline-none font-mono text-sm text-gray-800 bg-gray-50/50"
+                className="flex-1 w-full p-4 resize-none focus:outline-hidden font-mono text-sm text-gray-800 bg-gray-50/50"
                 readOnly
                 value={compiledPrompt}
                 placeholder="Your compiled prompt will appear here..."

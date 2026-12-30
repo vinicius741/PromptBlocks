@@ -115,7 +115,7 @@ export function BuilderPage() {
   if (!program) {
     return (
       <main className="mx-auto max-w-xl p-8">
-        <section className="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-sm">
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 text-center shadow-xs">
           <h1 className="text-2xl font-bold text-slate-900">
             Program not found
           </h1>
@@ -254,7 +254,7 @@ export function BuilderPage() {
 
   return (
     <main className="flex h-screen flex-col">
-      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white/95 px-5 py-3 backdrop-blur">
+      <header className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white/95 px-5 py-3 backdrop-blur-sm">
         <div>
           <p className="text-xs font-semibold uppercase tracking-wide text-sky-700">
             {activeProgram.category}

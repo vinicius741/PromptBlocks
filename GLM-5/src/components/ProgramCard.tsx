@@ -47,7 +47,7 @@ export function ProgramCard({ program, onRename, onDuplicate, onDelete }: Progra
   };
 
   return (
-    <div className="group relative rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition hover:shadow-md">
+    <div className="group relative rounded-lg border border-gray-200 bg-white p-4 shadow-xs transition hover:shadow-md">
       <div onClick={handleOpen} className="cursor-pointer">
         {isEditing ? (
           <input
@@ -63,7 +63,7 @@ export function ProgramCard({ program, onRename, onDuplicate, onDelete }: Progra
               }
             }}
             onClick={(e) => e.stopPropagation()}
-            className="w-full rounded border border-blue-500 px-2 py-1 text-lg font-semibold focus:outline-none"
+            className="w-full rounded-sm border border-blue-500 px-2 py-1 text-lg font-semibold focus:outline-hidden"
             autoFocus
           />
         ) : (
@@ -80,7 +80,7 @@ export function ProgramCard({ program, onRename, onDuplicate, onDelete }: Progra
       <div className="absolute right-2 top-2">
         <button
           onClick={() => setShowMenu(!showMenu)}
-          className="rounded p-1 text-gray-400 opacity-0 transition hover:bg-gray-100 hover:text-gray-600 group-hover:opacity-100"
+          className="rounded-sm p-1 text-gray-400 opacity-0 transition hover:bg-gray-100 hover:text-gray-600 group-hover:opacity-100"
         >
           ⋯
         </button>

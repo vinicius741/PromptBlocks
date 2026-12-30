@@ -33,7 +33,7 @@ export default function ProgramCard({ program, onRename, onDuplicate, onDelete }
   });
 
   return (
-    <div className="group rounded-lg border border-gray-200 bg-white p-4 shadow-sm transition-shadow hover:shadow-md">
+    <div className="group rounded-lg border border-gray-200 bg-white p-4 shadow-xs transition-shadow hover:shadow-md">
       <div
         className="mb-2 cursor-pointer"
         onClick={() => navigate(`/builder/${program.id}`)}
@@ -47,25 +47,25 @@ export default function ProgramCard({ program, onRename, onDuplicate, onDelete }
       <div className="flex gap-2">
         <button
           onClick={() => navigate(`/builder/${program.id}`)}
-          className="rounded bg-blue-500 px-3 py-1 text-xs font-medium text-white hover:bg-blue-600"
+          className="rounded-sm bg-blue-500 px-3 py-1 text-xs font-medium text-white hover:bg-blue-600"
         >
           Open
         </button>
         <button
           onClick={handleRename}
-          className="rounded border border-gray-200 px-3 py-1 text-xs text-gray-600 hover:bg-gray-50"
+          className="rounded-sm border border-gray-200 px-3 py-1 text-xs text-gray-600 hover:bg-gray-50"
         >
           Rename
         </button>
         <button
           onClick={() => onDuplicate(program.id)}
-          className="rounded border border-gray-200 px-3 py-1 text-xs text-gray-600 hover:bg-gray-50"
+          className="rounded-sm border border-gray-200 px-3 py-1 text-xs text-gray-600 hover:bg-gray-50"
         >
           Duplicate
         </button>
         <button
           onClick={handleDelete}
-          className="rounded border border-gray-200 px-3 py-1 text-xs text-red-500 hover:bg-red-50"
+          className="rounded-sm border border-gray-200 px-3 py-1 text-xs text-red-500 hover:bg-red-50"
         >
           Delete
         </button>

@@ -49,7 +49,7 @@ export function CanvasBlock({ block, onEdit, onDuplicate, onRemove }: CanvasBloc
     <div
       ref={setNodeRef}
       style={style}
-      className="rounded-lg border border-gray-200 bg-white p-4 shadow-sm"
+      className="rounded-lg border border-gray-200 bg-white p-4 shadow-xs"
     >
       <div className="flex items-start justify-between gap-2">
         <div className="flex-1">
@@ -70,19 +70,19 @@ export function CanvasBlock({ block, onEdit, onDuplicate, onRemove }: CanvasBloc
       <div className="mt-3 flex gap-2">
         <button
           onClick={onEdit}
-          className="rounded bg-gray-100 px-2 py-1 text-xs text-gray-700 transition hover:bg-gray-200"
+          className="rounded-sm bg-gray-100 px-2 py-1 text-xs text-gray-700 transition hover:bg-gray-200"
         >
           Edit
         </button>
         <button
           onClick={onDuplicate}
-          className="rounded bg-gray-100 px-2 py-1 text-xs text-gray-700 transition hover:bg-gray-200"
+          className="rounded-sm bg-gray-100 px-2 py-1 text-xs text-gray-700 transition hover:bg-gray-200"
         >
           Duplicate
         </button>
         <button
           onClick={onRemove}
-          className="rounded bg-red-50 px-2 py-1 text-xs text-red-600 transition hover:bg-red-100"
+          className="rounded-sm bg-red-50 px-2 py-1 text-xs text-red-600 transition hover:bg-red-100"
         >
           Remove
         </button>

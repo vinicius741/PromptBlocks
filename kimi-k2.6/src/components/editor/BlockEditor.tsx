@@ -27,7 +27,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
             <span className="text-sm font-medium text-gray-700">Role</span>
             <input
               type="text"
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
               placeholder="e.g., Expert Developer"
               value={d.role}
               onChange={(e) => updateData({ role: e.target.value })}
@@ -41,7 +41,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
           <label className="block">
             <span className="text-sm font-medium text-gray-700">Task</span>
             <textarea
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
               rows={4}
               placeholder="Describe the task..."
               value={d.task}
@@ -56,7 +56,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
           <label className="block">
             <span className="text-sm font-medium text-gray-700">Context</span>
             <textarea
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
               rows={4}
               placeholder="Provide background context..."
               value={d.context}
@@ -74,7 +74,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
               <div key={idx} className="flex gap-2">
                 <input
                   type="text"
-                  className="flex-1 rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+                  className="flex-1 rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
                   placeholder="Constraint"
                   value={item}
                   onChange={(e) => {
@@ -84,7 +84,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
                   }}
                 />
                 <button
-                  className="px-2 py-1 text-xs rounded border border-red-200 hover:bg-red-50 text-red-600"
+                  className="px-2 py-1 text-xs rounded-sm border border-red-200 hover:bg-red-50 text-red-600"
                   onClick={() => {
                     const next = d.items.filter((_, i) => i !== idx)
                     updateData({ items: next })
@@ -95,7 +95,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
               </div>
             ))}
             <button
-              className="text-xs px-3 py-1.5 rounded bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200"
+              className="text-xs px-3 py-1.5 rounded-sm bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200"
               onClick={() => updateData({ items: [...d.items, ''] })}
             >
               Add Constraint
@@ -110,7 +110,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
             <span className="text-sm font-medium text-gray-700">Tone</span>
             <input
               type="text"
-              className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+              className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
               placeholder="e.g., Professional and concise"
               value={d.tone}
               onChange={(e) => updateData({ tone: e.target.value })}
@@ -125,7 +125,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
             <label className="block">
               <span className="text-sm font-medium text-gray-700">Format</span>
               <select
-                className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+                className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
                 value={d.format}
                 onChange={(e) => updateData({ format: e.target.value })}
               >
@@ -138,7 +138,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
               <label className="block">
                 <span className="text-sm font-medium text-gray-700">JSON Schema (optional)</span>
                 <textarea
-                  className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+                  className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
                   rows={4}
                   placeholder='e.g., { "type": "object", ... }'
                   value={d.schema || ''}
@@ -159,7 +159,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
                 <div className="flex items-center justify-between">
                   <span className="text-xs font-semibold text-gray-500">Example {idx + 1}</span>
                   <button
-                    className="text-xs px-2 py-1 rounded border border-red-200 hover:bg-red-50 text-red-600"
+                    className="text-xs px-2 py-1 rounded-sm border border-red-200 hover:bg-red-50 text-red-600"
                     onClick={() => {
                       const next = d.examples.filter((_, i) => i !== idx)
                       updateData({ examples: next })
@@ -171,7 +171,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
                 <label className="block">
                   <span className="text-xs text-gray-600">Input</span>
                   <textarea
-                    className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+                    className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
                     rows={2}
                     value={ex.input}
                     onChange={(e) => {
@@ -184,7 +184,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
                 <label className="block">
                   <span className="text-xs text-gray-600">Output</span>
                   <textarea
-                    className="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
+                    className="mt-1 block w-full rounded-md border-gray-300 shadow-xs focus:border-blue-500 focus:ring-blue-500 text-sm px-3 py-2"
                     rows={2}
                     value={ex.output}
                     onChange={(e) => {
@@ -197,7 +197,7 @@ export function BlockEditor({ block, onChange }: BlockEditorProps) {
               </div>
             ))}
             <button
-              className="text-xs px-3 py-1.5 rounded bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200"
+              className="text-xs px-3 py-1.5 rounded-sm bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200"
               onClick={() => updateData({ examples: [...d.examples, { input: '', output: '' }] })}
             >
               Add Example

@@ -16,7 +16,7 @@ export default function LibraryBlock({ def, onClick }: LibraryBlockProps) {
   return (
     <div
       ref={setNodeRef}
-      className="flex w-full text-left border border-gray-200 rounded-lg bg-white hover:border-blue-400 hover:shadow-sm transition group relative"
+      className="flex w-full text-left border border-gray-200 rounded-lg bg-white hover:border-blue-400 hover:shadow-xs transition group relative"
     >
       <div
         {...attributes}

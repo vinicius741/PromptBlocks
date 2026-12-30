@@ -1,11 +1,5 @@
 export type BlockType =
-  | 'role'
-  | 'task'
-  | 'context'
-  | 'constraints'
-  | 'tone'
-  | 'outputFormat'
-  | 'examples'
+  'role' | 'task' | 'context' | 'constraints' | 'tone' | 'outputFormat' | 'examples'
 
 export interface RoleData {
   role: string
@@ -44,13 +38,7 @@ export interface ExamplesData {
 }
 
 export type BlockData =
-  | RoleData
-  | TaskData
-  | ContextData
-  | ConstraintsData
-  | ToneData
-  | OutputFormatData
-  | ExamplesData
+  RoleData | TaskData | ContextData | ConstraintsData | ToneData | OutputFormatData | ExamplesData
 
 export interface BlockInstance {
   id: string

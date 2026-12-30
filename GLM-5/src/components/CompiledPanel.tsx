@@ -27,7 +27,7 @@ export function CompiledPanel({ blocks }: CompiledPanelProps) {
         <button
           onClick={handleCopy}
           disabled={!compiledPrompt}
-          className="rounded bg-blue-600 px-3 py-1 text-xs text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
+          className="rounded-sm bg-blue-600 px-3 py-1 text-xs text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
         >
           {copied ? 'Copied!' : 'Copy'}
         </button>
@@ -35,7 +35,7 @@ export function CompiledPanel({ blocks }: CompiledPanelProps) {
       <textarea
         readOnly
         value={compiledPrompt || 'Add blocks to see the compiled prompt...'}
-        className="h-32 w-full resize-none rounded border border-gray-300 bg-white p-2 font-mono text-sm text-gray-800"
+        className="h-32 w-full resize-none rounded-sm border border-gray-300 bg-white p-2 font-mono text-sm text-gray-800"
       />
     </div>
   );

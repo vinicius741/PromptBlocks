@@ -43,7 +43,7 @@ function BlockLibraryItem({ config }: BlockLibraryItemProps) {
       {...attributes}
       className={`
         flex items-center gap-3 p-3 mb-2 bg-white border border-gray-200 rounded-lg
-        cursor-grab hover:border-blue-400 hover:shadow-sm transition-all
+        cursor-grab hover:border-blue-400 hover:shadow-xs transition-all
         ${isDragging ? 'opacity-50' : 'opacity-100'}
       `}
     >

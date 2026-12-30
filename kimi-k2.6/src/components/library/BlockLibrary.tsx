@@ -41,7 +41,7 @@ function LibraryItem({
     <div
       ref={setNodeRef}
       style={style}
-      className="flex items-center justify-between gap-2 p-3 mb-2 bg-white border border-gray-200 rounded-md shadow-sm hover:border-blue-300 cursor-grab active:cursor-grabbing"
+      className="flex items-center justify-between gap-2 p-3 mb-2 bg-white border border-gray-200 rounded-md shadow-xs hover:border-blue-300 cursor-grab active:cursor-grabbing"
       {...listeners}
       {...attributes}
     >
@@ -50,7 +50,7 @@ function LibraryItem({
         <div className="text-xs text-gray-500 truncate">{description}</div>
       </div>
       <button
-        className="text-xs px-2 py-1 rounded bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 shrink-0"
+        className="text-xs px-2 py-1 rounded-sm bg-blue-50 text-blue-700 hover:bg-blue-100 border border-blue-200 shrink-0"
         onPointerDown={(e) => e.stopPropagation()}
         onClick={(e) => {
           e.stopPropagation()

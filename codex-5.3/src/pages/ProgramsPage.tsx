@@ -29,7 +29,7 @@ export function ProgramsPage() {
 
   return (
     <main className="mx-auto max-w-6xl p-6">
-      <header className="mb-8 rounded-3xl border border-slate-200 bg-white/95 p-6 shadow-sm backdrop-blur">
+      <header className="mb-8 rounded-3xl border border-slate-200 bg-white/95 p-6 shadow-xs backdrop-blur-sm">
         <p className="text-sm font-semibold uppercase tracking-wide text-sky-700">
           PromptBlocks
         </p>
@@ -43,14 +43,14 @@ export function ProgramsPage() {
 
         <div className="mt-5 grid gap-3 sm:grid-cols-[1fr_220px_auto]">
           <input
-            className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm outline-none ring-sky-300 focus:border-sky-400 focus:ring-2"
+            className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm outline-hidden ring-sky-300 focus:border-sky-400 focus:ring-2"
             onChange={(event) => setDraftName(event.target.value)}
             placeholder="Program name"
             type="text"
             value={draftName}
           />
           <input
-            className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm outline-none ring-sky-300 focus:border-sky-400 focus:ring-2"
+            className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm outline-hidden ring-sky-300 focus:border-sky-400 focus:ring-2"
             onChange={(event) => setDraftCategory(event.target.value)}
             placeholder="Category"
             type="text"

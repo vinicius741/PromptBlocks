@@ -26,14 +26,14 @@ export function CompiledPanel({ blocks }: CompiledPanelProps) {
         <h3 className="text-sm font-semibold text-gray-700">Compiled Prompt</h3>
         <button
           onClick={handleCopy}
-          className="text-xs px-3 py-1.5 rounded bg-gray-100 text-gray-700 hover:bg-gray-200 border border-gray-200"
+          className="text-xs px-3 py-1.5 rounded-sm bg-gray-100 text-gray-700 hover:bg-gray-200 border border-gray-200"
         >
           {copied ? 'Copied!' : 'Copy'}
         </button>
       </div>
       <textarea
         readOnly
-        className="w-full h-40 rounded-md border-gray-300 bg-gray-50 text-sm px-3 py-2 font-mono resize-none focus:outline-none"
+        className="w-full h-40 rounded-md border-gray-300 bg-gray-50 text-sm px-3 py-2 font-mono resize-none focus:outline-hidden"
         value={text}
       />
     </div>

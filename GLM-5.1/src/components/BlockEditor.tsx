@@ -29,7 +29,7 @@ export default function BlockEditor({ block, onChange, onClose }: BlockEditorPro
         </h3>
         <button
           onClick={onClose}
-          className="rounded p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600"
+          className="rounded-sm p-1 text-gray-400 hover:bg-gray-100 hover:text-gray-600"
         >
           <svg className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -66,7 +66,7 @@ function Label({ children }: { children: React.ReactNode }) {
   return <label className="mb-1 block text-xs font-medium text-gray-600">{children}</label>;
 }
 
-const inputCls = 'w-full rounded border border-gray-300 px-3 py-2 text-sm focus:border-blue-400 focus:outline-none focus:ring-1 focus:ring-blue-200';
+const inputCls = 'w-full rounded-sm border border-gray-300 px-3 py-2 text-sm focus:border-blue-400 focus:outline-hidden focus:ring-1 focus:ring-blue-200';
 
 function RoleEditor({ data, onChange }: { data: RoleData; onChange: (d: BlockData) => void }) {
   return (
@@ -130,7 +130,7 @@ function ConstraintsEditor({ data, onChange }: { data: ConstraintsData; onChange
           {items.length > 1 && (
             <button
               onClick={() => onChange({ items: items.filter((_, j) => j !== i) })}
-              className="rounded p-2 text-gray-400 hover:bg-red-50 hover:text-red-500"
+              className="rounded-sm p-2 text-gray-400 hover:bg-red-50 hover:text-red-500"
             >
               <svg className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -141,7 +141,7 @@ function ConstraintsEditor({ data, onChange }: { data: ConstraintsData; onChange
       ))}
       <button
         onClick={() => onChange({ items: [...items, ''] })}
-        className="self-start rounded border border-dashed border-gray-300 px-3 py-1 text-xs text-gray-500 hover:border-gray-400 hover:text-gray-700"
+        className="self-start rounded-sm border border-dashed border-gray-300 px-3 py-1 text-xs text-gray-500 hover:border-gray-400 hover:text-gray-700"
       >
         + Add constraint
       </button>
@@ -201,13 +201,13 @@ function ExamplesEditor({ data, onChange }: { data: ExamplesData; onChange: (d: 
     <div className="flex flex-col gap-3">
       <Label>Example pairs</Label>
       {pairs.map((pair, i) => (
-        <div key={i} className="flex flex-col gap-1 rounded border border-gray-100 p-2">
+        <div key={i} className="flex flex-col gap-1 rounded-sm border border-gray-100 p-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-medium text-gray-500">Example {i + 1}</span>
             {pairs.length > 1 && (
               <button
                 onClick={() => onChange({ pairs: pairs.filter((_, j) => j !== i) })}
-                className="rounded p-1 text-gray-400 hover:bg-red-50 hover:text-red-500"
+                className="rounded-sm p-1 text-gray-400 hover:bg-red-50 hover:text-red-500"
               >
                 <svg className="h-3 w-3" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
@@ -239,7 +239,7 @@ function ExamplesEditor({ data, onChange }: { data: ExamplesData; onChange: (d: 
       ))}
       <button
         onClick={() => onChange({ pairs: [...pairs, { input: '', output: '' }] })}
-        className="self-start rounded border border-dashed border-gray-300 px-3 py-1 text-xs text-gray-500 hover:border-gray-400 hover:text-gray-700"
+        className="self-start rounded-sm border border-dashed border-gray-300 px-3 py-1 text-xs text-gray-500 hover:border-gray-400 hover:text-gray-700"
       >
         + Add example
       </button>

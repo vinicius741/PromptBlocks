@@ -13,7 +13,7 @@ function DraggableBlock({ meta }: { meta: (typeof BLOCK_TYPES)[number] }) {
       ref={setNodeRef}
       {...listeners}
       {...attributes}
-      className={`flex items-center gap-2 rounded-lg border border-gray-200 bg-white p-3 shadow-sm transition-shadow cursor-grab select-none ${
+      className={`flex items-center gap-2 rounded-lg border border-gray-200 bg-white p-3 shadow-xs transition-shadow cursor-grab select-none ${
         isDragging ? 'opacity-50 shadow-lg' : 'hover:shadow-md'
       }`}
     >

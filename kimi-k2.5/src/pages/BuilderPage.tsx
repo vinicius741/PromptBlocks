@@ -222,14 +222,14 @@ export function BuilderPage() {
             <div className="h-6 w-px bg-gray-200" />
 
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 bg-gradient-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
+              <div className="w-8 h-8 bg-linear-to-br from-blue-500 to-purple-600 rounded-lg flex items-center justify-center">
                 <Sparkles className="w-4 h-4 text-white" />
               </div>
               <input
                 type="text"
                 value={program.name}
                 onChange={(e) => handleNameChange(e.target.value)}
-                className="text-lg font-semibold text-gray-900 bg-transparent border-none focus:outline-none focus:ring-2 focus:ring-blue-500 rounded px-2 -ml-2 min-w-[200px]"
+                className="text-lg font-semibold text-gray-900 bg-transparent border-none focus:outline-hidden focus:ring-2 focus:ring-blue-500 rounded-sm px-2 -ml-2 min-w-[200px]"
               />
             </div>
           </div>

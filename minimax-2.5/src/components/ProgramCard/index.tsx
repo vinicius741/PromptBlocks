@@ -69,7 +69,7 @@ export const ProgramCard: React.FC<ProgramCardProps> = ({
               onChange={(e) => setEditName(e.target.value)}
               onBlur={handleSave}
               onKeyDown={handleKeyDown}
-              className="text-sm font-medium text-slate-800 bg-transparent border-b border-primary focus:outline-none"
+              className="text-sm font-medium text-slate-800 bg-transparent border-b border-primary focus:outline-hidden"
             />
           ) : (
             <h3 className="text-sm font-semibold text-slate-800 truncate max-w-[150px]">
@@ -80,21 +80,21 @@ export const ProgramCard: React.FC<ProgramCardProps> = ({
         <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
           <button
             onClick={() => setIsEditing(true)}
-            className="p-1.5 rounded hover:bg-slate-100 text-slate-400 hover:text-slate-600"
+            className="p-1.5 rounded-sm hover:bg-slate-100 text-slate-400 hover:text-slate-600"
             title="Rename"
           >
             <Edit2 size={14} />
           </button>
           <button
             onClick={() => onDuplicate(program.id)}
-            className="p-1.5 rounded hover:bg-slate-100 text-slate-400 hover:text-slate-600"
+            className="p-1.5 rounded-sm hover:bg-slate-100 text-slate-400 hover:text-slate-600"
             title="Duplicate"
           >
             <Copy size={14} />
           </button>
           <button
             onClick={() => onDelete(program.id)}
-            className="p-1.5 rounded hover:bg-red-50 text-slate-400 hover:text-red-500"
+            className="p-1.5 rounded-sm hover:bg-red-50 text-slate-400 hover:text-red-500"
             title="Delete"
           >
             <Trash2 size={14} />
@@ -103,7 +103,7 @@ export const ProgramCard: React.FC<ProgramCardProps> = ({
       </div>
       
       <div className="mb-3">
-        <span className="inline-block px-2 py-0.5 text-xs font-medium bg-slate-100 text-slate-600 rounded">
+        <span className="inline-block px-2 py-0.5 text-xs font-medium bg-slate-100 text-slate-600 rounded-sm">
           {program.category || 'Uncategorized'}
         </span>
       </div>

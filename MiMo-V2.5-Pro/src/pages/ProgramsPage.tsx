@@ -67,7 +67,7 @@ export function ProgramsPage() {
           </div>
           <button
             onClick={() => setShowCreate(true)}
-            className="rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-blue-500"
+            className="rounded-lg bg-blue-600 px-4 py-2.5 text-sm font-semibold text-white shadow-xs hover:bg-blue-500"
           >
             + New Program
           </button>
@@ -75,11 +75,11 @@ export function ProgramsPage() {
 
         {/* Create form */}
         {showCreate && (
-          <div className="mb-6 rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+          <div className="mb-6 rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
             <h2 className="mb-3 text-sm font-semibold text-slate-700">Create New Program</h2>
             <div className="grid gap-3 sm:grid-cols-3">
               <input
-                className="rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                className="rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
                 onChange={(e) => setNewName(e.target.value)}
                 onKeyDown={(e) => e.key === 'Enter' && handleCreate()}
                 placeholder="Program name"
@@ -87,7 +87,7 @@ export function ProgramsPage() {
                 value={newName}
               />
               <input
-                className="rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500"
+                className="rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-blue-500 focus:outline-hidden focus:ring-1 focus:ring-blue-500"
                 onChange={(e) => setNewCategory(e.target.value)}
                 onKeyDown={(e) => e.key === 'Enter' && handleCreate()}
                 placeholder="Category"

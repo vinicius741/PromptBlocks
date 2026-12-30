@@ -43,7 +43,7 @@ export function ProgramsPage() {
           <h1 className="text-2xl font-bold text-gray-800">PromptBlocks</h1>
           <button
             onClick={() => setShowNewModal(true)}
-            className="rounded bg-blue-600 px-4 py-2 text-white transition hover:bg-blue-700"
+            className="rounded-sm bg-blue-600 px-4 py-2 text-white transition hover:bg-blue-700"
           >
             + New Program
           </button>
@@ -58,7 +58,7 @@ export function ProgramsPage() {
             <p className="mb-6 text-gray-500">Create your first prompt program to get started</p>
             <button
               onClick={() => setShowNewModal(true)}
-              className="rounded bg-blue-600 px-6 py-3 text-white transition hover:bg-blue-700"
+              className="rounded-sm bg-blue-600 px-6 py-3 text-white transition hover:bg-blue-700"
             >
               + Create Program
             </button>
@@ -96,7 +96,7 @@ export function ProgramsPage() {
                   value={newName}
                   onChange={(e) => setNewName(e.target.value)}
                   placeholder="My Prompt Program"
-                  className="w-full rounded border border-gray-300 p-2 focus:border-blue-500 focus:outline-none"
+                  className="w-full rounded-sm border border-gray-300 p-2 focus:border-blue-500 focus:outline-hidden"
                   autoFocus
                   onKeyDown={(e) => {
                     if (e.key === 'Enter') handleCreate();
@@ -110,7 +110,7 @@ export function ProgramsPage() {
                   value={newCategory}
                   onChange={(e) => setNewCategory(e.target.value)}
                   placeholder="General"
-                  className="w-full rounded border border-gray-300 p-2 focus:border-blue-500 focus:outline-none"
+                  className="w-full rounded-sm border border-gray-300 p-2 focus:border-blue-500 focus:outline-hidden"
                 />
               </div>
             </div>
@@ -121,14 +121,14 @@ export function ProgramsPage() {
                   setNewName('');
                   setNewCategory('General');
                 }}
-                className="rounded border border-gray-300 px-4 py-2 text-gray-700 transition hover:bg-gray-50"
+                className="rounded-sm border border-gray-300 px-4 py-2 text-gray-700 transition hover:bg-gray-50"
               >
                 Cancel
               </button>
               <button
                 onClick={handleCreate}
                 disabled={!newName.trim()}
-                className="rounded bg-blue-600 px-4 py-2 text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
+                className="rounded-sm bg-blue-600 px-4 py-2 text-white transition hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-50"
               >
                 Create
               </button>

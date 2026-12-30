@@ -18,7 +18,7 @@ export function CompiledPanel({ compiledPrompt }: CompiledPanelProps) {
   }
 
   return (
-    <section className="border-t border-slate-200 bg-white/95 p-4 backdrop-blur">
+    <section className="border-t border-slate-200 bg-white/95 p-4 backdrop-blur-sm">
       <div className="mb-2 flex items-center justify-between">
         <h2 className="text-lg font-bold text-slate-900">Compiled Prompt</h2>
         <button
@@ -32,7 +32,7 @@ export function CompiledPanel({ compiledPrompt }: CompiledPanelProps) {
       </div>
 
       <textarea
-        className="h-56 w-full resize-none rounded-xl border border-slate-300 bg-slate-50 p-3 font-mono text-sm leading-relaxed text-slate-800 outline-none"
+        className="h-56 w-full resize-none rounded-xl border border-slate-300 bg-slate-50 p-3 font-mono text-sm leading-relaxed text-slate-800 outline-hidden"
         placeholder="Add content to blocks and the compiled prompt will appear here."
         readOnly
         value={compiledPrompt}
